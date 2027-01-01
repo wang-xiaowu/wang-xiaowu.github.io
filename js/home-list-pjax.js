@@ -1,0 +1,1 @@
+!function(){"use strict";document.addEventListener("pjax:complete",(function(){var t=/^\/(?:page\/\d+\/?)?$/.test(location.pathname);document.body.classList.toggle("home-list",t)}))}();
